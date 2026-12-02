@@ -10,11 +10,12 @@ Direct 4k movies index watch and download :
  7. https://mazatv.com/
  8. https://www.homemadexxxporn.com/contents/videos/0/
  9. https://yaso.su/NRokKjO3
- 10. All otts :
- 11. shows : https://www.1shows.org/
- 12.  1Flex : https://www.1flex.org/
- 13.  1Tube : https://www.1tube.org/
- 14.  Enma : https://www.enma.lol/
- 15.  Vidsrc : https://www.vidsrc.wtf/
- 16.  Android apks :
- 17.  https://fdroid.tabler.dev/
+ 10. https://vegamovie1.com.in/xfsearch/genre/adult/page/3/
+ 11. All otts :
+ 12. shows : https://www.1shows.org/
+ 13.  1Flex : https://www.1flex.org/
+ 14.  1Tube : https://www.1tube.org/
+ 15.  Enma : https://www.enma.lol/
+ 16.  Vidsrc : https://www.vidsrc.wtf/
+ 17.  Android apks :
+ 18.  https://fdroid.tabler.dev/
